@@ -56,9 +56,9 @@
     </figure>
 
     <dl class="case-meta-strip">
-      <div><dt>Type</dt><dd>Web app (mobile planned)</dd></div>
-      <div><dt>Status</dt><dd>Hackathon entry, now in active development, not yet launched</dd></div>
-      <div><dt>Timeline</dt><dd>Feb 2026 – present</dd></div>
+      <div><dt>Type</dt><dd>Web app</dd></div>
+      <div><dt>Status</dt><dd>Hackathon entry, developed further afterward, stopped before launch</dd></div>
+      <div><dt>Timeline</dt><dd>Feb 2026 – May 2026</dd></div>
       <div><dt>My role</dt><dd>Backend &amp; research (with a teammate), wired it end to end, shared design</dd></div>
       <div><dt>Tools</dt><dd>Figma, Vite/React/TypeScript, Python (FastAPI), Supabase</dd></div>
       <div><dt>Team</dt><dd>Team of 3</dd></div>
@@ -151,7 +151,7 @@
           <div>
             <h3>From hackathon app to web product, with a sharper direction</h3>
             <p>The version we submitted to the hackathon was a mobile app. After submitting, we asked whether it would survive as a real product. The answer was no. Our audience wasn't specific enough, and the product didn't feel different enough from the AI tools already out there.</p>
-            <p>So we redrew it. Instead of "an app with AI features," Asah became an <strong>AI business manager</strong>, positioned like a real employee, not a tool. The user hires other AI agents as workers, and Asah supervises all of them, so the user never has to. That gave us a clear audience and a clear difference at once. We also moved to <strong>web-first</strong>: the work Asah handles fits a larger screen better than a phone. (A mobile version is still planned, but web is the home.)</p>
+            <p>So we redrew it. Instead of "an app with AI features," Asah became an <strong>AI business manager</strong>, positioned like a real employee, not a tool. The user hires other AI agents as workers, and Asah supervises all of them, so the user never has to. That gave us a clear audience and a clear difference at once. We also moved to <strong>web-first</strong>: the work Asah handles fits a larger screen better than a phone. (A mobile version was planned for later.)</p>
             <p>The tradeoff: we walked away from a finished hackathon app and committed to a much larger build. We decided a clear, defensible product was worth more than a head start.</p>
             <figure class="artifact is-phone">
               <img width="804" height="1776" loading="lazy" decoding="async" src="../assets/images/asah/asah-old-home.png" alt="The hackathon app's home screen on a phone: a 53% success-rate score for the business idea, estimated monthly profit, buttons to upload or scan a document, and an alert about risk signals found in a partnership agreement." style="width:100%;height:auto">
@@ -218,7 +218,7 @@
       <h2>How it <em>works</em></h2>
     </div>
     <div class="case-body">
-      <p>The beginner-friendly surface above only works if something underneath absorbs the complexity it's hiding. This is that half: the current web build, not the version we submitted to the hackathon.</p>
+      <p>The beginner-friendly surface above only works if something underneath absorbs the complexity it's hiding. This is that half: the final web build, not the version we submitted to the hackathon.</p>
       <p><strong>One contract, swappable engines.</strong> The app doesn't talk to agents directly. It talks to a single interface, <code>AgentRuntime</code>: send a request, get back an output with a status of <code>ok</code>, <code>uncertain</code>, or <code>error</code>, plus the sources the agent found its answer from. Whichever real backend is answering gets swapped in behind that one interface. Until an engine is plugged in, the default implementation returns an error instead of a made-up answer. The "don't guess" rule from 02 isn't house style here, it's the type the code compiles against. Requests are cancelable mid-flight, because a research report costs real money per run and can take minutes to come back.</p>
 
       <figure class="case-image-figure">
@@ -228,9 +228,9 @@
 
       <p><strong>Real backends, not mocks, for three agents.</strong> An Email agent (behind Google OAuth), a Research agent, and an SDR agent each run as their own Python (FastAPI) service, reached through one file that owns every request and response mapping for that agent, so a backend change touches one seam, not the app. Getting an agent that far, with a working auth flow, a real HTTP contract, and a UI that survives a slow or failed response instead of hanging, turned out to be most of the actual engineering.</p>
       <p><strong>Supervision, made visible.</strong> A running activity log records only real agent executions, never the seed agents, each with a one-line result and a link back to where it happened.</p>
-      <p><strong>RAG, where it stands honestly.</strong> The knowledge layer is being rebuilt right now: Postgres with pgvector, documents chunked and embedded, retrieved before an agent answers, and it isn't finished. The hackathon version had a working version of exactly this for a different job: scanning uploaded contracts for risk, with a jurisdiction-rules fallback so an empty search still returned something grounded. That's the bar the rebuild is aimed at, not a hypothetical.</p>
-      <p><strong>What isn't built yet.</strong> The verification loop that "Asah supervises agents" implies, one agent's output getting checked before a user sees it. The contract has room for it (that's what the <code>uncertain</code> status is for), but nothing assigns it automatically today. That gap is real, and it's what Reflection points at under "what's next."</p>
-      <p><strong>Stack:</strong> Vite + React + TypeScript on the frontend; Python (FastAPI) for the agent backends; storage moving from local-only to Supabase (Postgres with row-level security, plus pgvector for the RAG rebuild above).</p>
+      <p><strong>RAG, where it stands honestly.</strong> The knowledge layer was mid-rebuild when we stopped: Postgres with pgvector, documents chunked and embedded, retrieved before an agent answers, and it wasn't finished. The hackathon version had a working version of exactly this for a different job: scanning uploaded contracts for risk, with a jurisdiction-rules fallback so an empty search still returned something grounded. That was the bar the rebuild was aimed at, not a hypothetical.</p>
+      <p><strong>What never got built.</strong> The verification loop that "Asah supervises agents" implies, one agent's output getting checked before a user sees it. The contract has room for it (that's what the <code>uncertain</code> status is for), but nothing assigned it automatically. That gap was still open when the project ended.</p>
+      <p><strong>Stack:</strong> Vite + React + TypeScript on the frontend; Python (FastAPI) for the agent backends; storage partway through a move from local-only to Supabase (Postgres with row-level security, plus pgvector for the RAG rebuild above).</p>
       <!-- TODO(Kelly): a Research report card would show the "don't guess" rule as visible
            interface — confidence labels (high/medium/low/unverified), the coloured dot ahead
            of each claim, numbers set in the brand colour, and citations folded under the claim.
@@ -293,9 +293,8 @@
       <h2><em>Outcome</em></h2>
     </div>
     <div class="case-body">
-      <p>The hackathon didn't end in a prize. The signal that mattered came from the design itself: the <strong>beginner-friendly UI</strong>, the part we'd been least sure about, turned out to be the part that kept working. It's what told us Asah was worth continuing past the hackathon, and it's the thread the current web version is built around.</p>
-      <p>Asah isn't finished yet, so we haven't put it in front of users formally. But friends we showed it to came back with the same things unprompted: <em>it's well built, the idea is good, it's beginner-friendly.</em> One piece of that feedback went further than we expected: because you <em>hire</em> agents instead of configuring features, the same product works for businesses in completely different fields, each one assembling the team it actually needs. That was the point of building hiring as the model, and nobody had to explain it for it to land.</p>
-      <p><span class="inline-note">[Kelly: showing it to 3-5 real founders and writing down one thing that changed because of it is still the single strongest thing you could add to this section.]</span></p>
+      <p>The hackathon didn't end in a prize. The signal that mattered came from the design itself: the <strong>beginner-friendly UI</strong>, the part we'd been least sure about, turned out to be the part that kept working. It's what told us Asah was worth continuing past the hackathon, and it's the thread the web version was built around.</p>
+      <p>Asah stopped before we put it in front of users formally. But friends we showed it to came back with the same things unprompted: <em>it's well built, the idea is good, it's beginner-friendly.</em> One piece of that feedback went further than we expected: because you <em>hire</em> agents instead of configuring features, the same product works for businesses in completely different fields, each one assembling the team it actually needs. That was the point of building hiring as the model, and nobody had to explain it for it to land.</p>
     </div>
   </section>
 
@@ -313,7 +312,7 @@
         <img width="2880" height="2048" loading="lazy" decoding="async" src="../assets/images/asah/asah-office.png" alt="The Office view: four department cards (Leadership, Strategy, Marketing, Operations) each holding one agent with its current task and a progress bar." style="width:100%;height:auto">
         <figcaption class="case-figure-caption">Why this sits here and not in the section above: the departments and the work are real, but the characters are listed rather than shown working.</figcaption>
       </figure>
-      <p><strong>What's next.</strong> Finishing the backend so Asah works end to end, not just on the design side. The web version is the home; the mobile version comes after.</p>
+      <p><strong>Where it ended.</strong> We kept building through May 2026, then decided not to launch. <span class="inline-note">[Kelly: add the reasons you decided not to launch. Said plainly, they make a strong ending for this case.]</span></p>
     </div>
   </section>
 
