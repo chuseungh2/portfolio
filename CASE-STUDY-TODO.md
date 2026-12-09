@@ -14,7 +14,22 @@ nothing gets lost in view-source. (Earlier there was a real bug where a duplicat
 rule made all of these visible to site visitors — that's fixed. If you ever want to see the notes
 while drafting, flip that one rule to `display: inline`.)
 
-**Current count: 23 notes** — home 1 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 6.
+**Current count: 22 notes** — home 1 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5.
+
+---
+
+## 2026-12-09 — Asah ended, Scrim onboarding corrected
+
+- **Asah stopped in May 2026 and won't launch.** Status, timeline (Feb – May 2026), type, `06 How it works`
+  and `08`/`09` now describe it in the past tense. "What's next" became **"Where it ended"**, with a new
+  inline note asking for the reasons it wasn't launched. The old `08` note (show it to 3-5 founders) was
+  removed, since that's no longer possible. Asah count stays at 3.
+- **Home row for Asah:** "backend lead" → "backend", to match the case page's own role line (backend built
+  with a teammate).
+- **Scrim onboarding is four questions, not three** (Figma Hi-fi: interests, experience level, how often you
+  play, what you're looking for). There was no "availability" question. Fixed in `05`, the decision h3, the
+  flow list, and a persona caption.
+- **Count recounted from the HTML:** todays-stock has 5 notes, not 6, so the total was already 22 before this pass.
 
 ---
 
