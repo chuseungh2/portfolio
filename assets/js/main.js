@@ -19,7 +19,8 @@
     'health-u': { layers: 3, amp: [20, 34], freq: [1.5, 2.1] }, // calm, long waves
     'scrim':    { layers: 5, amp: [12, 30], freq: [2.8, 3.8] }, // energetic, layered
     'performing-wellness': { layers: 4, amp: [16, 28], freq: [2.0, 2.6] }, // measured, editorial
-    'todays-stock':        { layers: 2, amp: [8, 18],  freq: [2.2, 2.8] }  // spare, one voice
+    'todays-stock':        { layers: 2, amp: [8, 18],  freq: [2.2, 2.8] }, // spare, one voice
+    'breathe-with-me':     { layers: 3, amp: [10, 22], freq: [1.2, 1.6] }  // slow, breath-paced
   };
 
   function buildMarkSVG(presetKey) {
@@ -197,7 +198,7 @@
     }
 
     document.querySelectorAll('a.work-row').forEach(row => {
-      const m = row.getAttribute('href').match(/(asah|health-u|scrim|performing-wellness|todays-stock)/);
+      const m = row.getAttribute('href').match(/(asah|health-u|scrim|performing-wellness|todays-stock|breathe-with-me)/);
       if (!m) return;
       const key = m[1];
 
