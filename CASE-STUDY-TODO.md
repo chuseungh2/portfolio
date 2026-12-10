@@ -14,7 +14,23 @@ nothing gets lost in view-source. (Earlier there was a real bug where a duplicat
 rule made all of these visible to site visitors — that's fixed. If you ever want to see the notes
 while drafting, flip that one rule to `display: inline`.)
 
-**Current count: 22 notes** — home 1 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5.
+**Current count: 28 notes** — home 1 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 6.
+
+---
+
+## 2026-12-10 — Breathe With Me added; every case gets a 4-cell TL;DR
+
+- **New case 06, `breathe-with-me/`** (SCAD Hack IX, 3rd place). Images in `assets/images/breathe-with-me/`
+  (status bars cropped off; the hero is a two-phone mockup), the pitch film in `assets/video/bwm-vision.mp4`.
+  Home row 06, Today's Stock's "Next case" now points here, sitemap updated.
+  Its 6 inline notes ask for: hackathon length and team count · links to the two papers and a check of
+  their one-line summaries · whether the goal matches what the team set · whether three activities was a
+  deliberate limit · whether the support card is the exit screen or the Talk screen · Kelly's own words for
+  the reflection.
+- **Snapshot is now four cells on all six cases: The problem · My role · Key decision · Result.** Reviewers
+  give a case a minute or two, often on a phone, so role, the headline decision and the result have to be
+  readable before any scrolling. Every line was taken from that page's own sections; nothing new was claimed.
+  `docs/case-study-structure.md` records the rule.
 
 ---
 
