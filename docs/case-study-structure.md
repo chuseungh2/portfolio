@@ -20,6 +20,13 @@ Every case study uses these eight sections, in this order:
 08  Reflection
 ```
 
+**Above the eight sections, every case opens with a four-cell TL;DR** (the `.snapshot` block):
+The problem · My role · Key decision · Result. Added 2026-12-10. Reviewers often give a case a minute
+or two, sometimes on a phone, so who did what, the headline decision and the result must be readable
+before scrolling. Keep each cell to one or two short sentences; the Result cell says what the design
+changed or what was observed (a prize, a test finding, a user's words), never a description of the
+product. Take every line from the page's own sections.
+
 **★ `Decisions & tradeoffs` is the headline section.** It's where constraint-driven judgment
 gets shown, which is the highest-value thing a design portfolio can demonstrate. Everything
 else exists to set it up or follow through on it. Give it the most room.
