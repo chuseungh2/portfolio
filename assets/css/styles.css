@@ -989,6 +989,14 @@ a.work-row:hover .row-thumb { transform: scale(1.02); }
   line-height: 1.65;
   color: var(--ink-soft);
 }
+/* Paper citations in a case body: underlined so they read as links */
+.case-body a.cite {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--vermilion);
+}
+.case-body a.cite:hover { color: var(--vermilion); }
 .case-body ul li::before,
 .case-ordered li::before,
 .teaser-copy li::before {
