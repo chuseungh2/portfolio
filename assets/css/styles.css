@@ -628,6 +628,9 @@ a.work-row:hover .row-thumb { transform: scale(1.02); }
 .play-card.is-soon { opacity: .78; }
 .play-card.is-soon:hover { transform: none; cursor: default; }
 .play-card.is-soon .play-link { border-bottom: 0; color: var(--stone); }
+/* a finished piece with nothing to open on the web yet (physical work) — full opacity, no lift */
+.play-card.is-static:hover { transform: none; cursor: default; }
+.play-card.is-static .play-link { border-bottom: 0; color: var(--stone); }
 .play-card .play-tag {
   font-family: var(--mono);
   font-size: 9px;
@@ -676,6 +679,27 @@ a.work-row:hover .row-thumb { transform: scale(1.02); }
   letter-spacing: -.025em;
   max-width: 14ch;
 }
+/* About page: one plain line under "Let's talk." */
+.about-contact-note {
+  margin-top: 28px;
+  max-width: 44ch;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+/* Home About: link through to the full About page */
+.about-more {
+  display: inline-block;
+  margin-top: 32px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 2px;
+  transition: color .2s, border-color .2s;
+}
+.about-more:hover { color: var(--vermilion); border-color: var(--vermilion); }
 .contact-links {
   display: flex;
   gap: 32px;
