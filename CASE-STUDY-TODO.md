@@ -14,7 +14,26 @@ nothing gets lost in view-source. (Earlier there was a real bug where a duplicat
 rule made all of these visible to site visitors — that's fixed. If you ever want to see the notes
 while drafting, flip that one rule to `display: inline`.)
 
-**Current count: 28 notes** — home 1 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 6.
+**Current count: 27 notes** — home 1 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 5.
+
+---
+
+## 2026-12-11 — Breathe With Me: research checked against the papers
+
+- **The research note is resolved.** The team's Figma (Hackathon-ix, "Articles" and "GPT Responses" sections) listed the
+  sources. Each one the page uses was checked against its abstract and linked by DOI: Kjærvik & Bushman 2024
+  (Clin Psychol Rev, 154 studies), Shao et al. 2024 (Mindfulness, 31 studies), Kapp et al. 2019 (Autism),
+  Li et al. 2023 (Front Psychol). Two corrections to the old one-liners: the 2024 review compared arousal-raising
+  *and* arousal-lowering activities and measured anger, not stress; Kapp et al. is about rocking and other stims
+  in autistic adults, not "slow rocking", and Maya has ADHD, so the page now says it's a less direct fit.
+  Breathing's effect on negative emotion was small in Shao et al., and the page says so.
+- **Not used:** the HRV biofeedback trial (5 weeks of daily training, not a single break), the JMIR ADHD game
+  (a usability study, no effectiveness data), Denson et al. 2012 (anger rumination vs. distraction; fits, but
+  the page doesn't need it yet).
+- **Open question for Kelly (not an inline note yet):** the Figma's first user flow was a punching game (punch a
+  dummy that apologizes, then leave the room). The shipped app is breathe / squeeze / sway. If the team dropped
+  the punching idea because of the venting research, that's the strongest decision on the page.
+- Count 28 → 27.
 
 ---
 
