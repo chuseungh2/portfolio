@@ -14,7 +14,23 @@ nothing gets lost in view-source. (Earlier there was a real bug where a duplicat
 rule made all of these visible to site visitors — that's fixed. If you ever want to see the notes
 while drafting, flip that one rule to `display: inline`.)
 
-**Current count: 27 notes** — home 1 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 5.
+**Current count: 26 notes** — home 0 · about 0 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 5.
+
+---
+
+## 2026-12-11 — About page and two Arduino pieces in the Playground
+
+- **New page `/about/`.** Copy approved by Kelly in chat: why AI/UX (Today's Stock, built for her mom), how she
+  works with AI (a record of rejected AI suggestions; sixteen test versions on Shape vs. Letter, stated as that one
+  project), off-screen making (PAWSE, Sneaky Cactus, knitting, travel for food), and that she's looking for a
+  summer 2027 UX internship. Linked from home About ("More about me →") and added to `sitemap.xml`.
+  The nav on case pages still points About to `index.html#about`, which now links on to `/about/`.
+- **Playground cards 04 PAWSE and 05 Sneaky Cactus** (UXDG 325, Fall 2026). PAWSE is solo; Sneaky Cactus was
+  made with Chanhwi Oh, credited on the card. Both are `.play-card.is-static` (full opacity, no hover lift)
+  because there's nothing to open on the web yet. Restore steps are in the HTML comment above card 04.
+- **Home Tools line:** Arduino added, and the `[Kelly: edit if you want]` note removed. Count 27 → 26.
+- **Waiting on files** (added to the parked-image table below): portrait (already listed), a knitting photo,
+  and the PAWSE / Sneaky Cactus lookbook images and demo video from Kelly's Google Drive.
 
 ---
 
@@ -422,7 +438,9 @@ Restore instructions are in an HTML comment at each spot in `index.html`:
 
 | Save as this exact path | Where it's used |
 |---|---|
-| `assets/images/seunghee-portrait.jpg` | Home, About — the slot used to render an empty bordered box labelled `[ portrait placeholder ]`. |
+| `assets/images/seunghee-portrait.jpg` | Home, About — the slot used to render an empty bordered box labelled `[ portrait placeholder ]`. **Also `/about/` hero** (restore comment there). |
+| `assets/images/about/knitting.jpg` | `/about/`, section 03 Off screen — one finished knitted piece. |
+| `assets/playground/` (PAWSE video or lookbook, Sneaky Cactus lookbook) | Home, Playground cards 04 and 05. Sources are in Kelly's Google Drive (UXDG 325 Project 1 and 2 folders). Video must be under 3.8 MB for web upload. |
 | ~~`assets/images/parents-gpt/`~~ | **Resolved 2026-08-28 — no longer needed.** The Parents' GPT teaser it belonged to is gone; the project shipped and became the full case at `/todays-stock/`, which deliberately has no images (see `CLAUDE.md`). |
 
 ### The Rhino playground card has nothing behind it
