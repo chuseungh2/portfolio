@@ -472,7 +472,7 @@ Restore instructions are in an HTML comment at each spot in `index.html`:
 | Save as this exact path | Where it's used |
 |---|---|
 | `assets/images/seunghee-portrait.jpg` | Home, About — the slot used to render an empty bordered box labelled `[ portrait placeholder ]`. **Also `/about/` hero** (restore comment there). |
-| `assets/images/about/knitting.jpg` | `/about/`, section 03 Off screen — one finished knitted piece. |
+| ~~`assets/images/about/knitting.jpg`~~ | **Resolved 2026-12-19** — three crochet photos (`assets/images/about/crochet-*.jpg`) are on `/about/`, section 03. It's crochet, not knitting; the copy now says "I crochet". |
 | ~~`assets/playground/`~~ | **Resolved 2026-12-19** — PAWSE and Sneaky Cactus now have pages with their media. |
 | ~~`assets/images/parents-gpt/`~~ | **Resolved 2026-08-28 — no longer needed.** The Parents' GPT teaser it belonged to is gone; the project shipped and became the full case at `/todays-stock/`, which deliberately has no images (see `CLAUDE.md`). |
 
