@@ -14,7 +14,7 @@ nothing gets lost in view-source. (Earlier there was a real bug where a duplicat
 rule made all of these visible to site visitors — that's fixed. If you ever want to see the notes
 while drafting, flip that one rule to `display: inline`.)
 
-**Current count: 27 notes** — home 0 · about 0 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 5 · sneaky-cactus 1.
+**Current count: 26 notes** — home 0 · about 0 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 5 · sneaky-cactus 0.
 
 ---
 
@@ -28,26 +28,14 @@ while drafting, flip that one rule to `display: inline`.)
 - **Privacy:** the PAWSE cardboard photo was cropped so a classmate's face in the background is out of frame.
   The roommate is not named on the site (the process book names her). Both demo videos show a person:
   **Kelly to confirm they're OK being on the public site** (same as the Breathe With Me film).
-- **New inline note (1):** sneaky-cactus "My role". The process book lists Chanhwi Oh as Key; the page
-  describes everything as "we" until Kelly says what she owned. Count 26 → 27.
+- **Sneaky Cactus role — resolved the same day.** Kelly: it was a true team project, and both of them did
+  every part together (idea, making, and the rest). "My role" now reads "Equal partner: idea, design and build,
+  all shared". The "(Key)" next to Chanhwi's name in the process book is not a lead role. The page keeps "we"
+  throughout. Count back to 26.
 - Each page has one "AI suggested / I changed" line: PAWSE (AI form renders → kept the barrier arm, dropped
   the box), Sneaky Cactus (Meshy mesh → rebuilt the inside, split the head after the print).
 
 ---
-
-## 2026-12-19 — Home first impression: hero, case order, Today's Stock list fix
-
-- **Hero** now reads "Warm enough to use, credible enough to trust." (Kelly's own positioning line,
-  moved up from the About heading). The home About heading became "Making AI feel less like AI.",
-  also her own words from the About paragraph, so the two don't repeat.
-- **Case order:** 01 Scrim · 02 Today's Stock · 03 Health U · 04 Breathe With Me · 05 Performing
-  Wellness · 06 Asah. Asah moved last because it ended in May 2026 and Kelly's part was backend.
-  Each case page's eyebrow number and "Next case" link follow the new order; Asah is now the one
-  that points back to the work index.
-- **Bug fixed:** Today's Stock "The shape of an answer" list was a 2-column grid, so the text after
-  each `<strong>` fell into the 46px number column, one word per line. Now a block with the number
-  absolutely placed; checked at 1440px and 390px.
-- No inline notes added or resolved; the count is unchanged.
 
 ## 2026-12-11 — About page and two Arduino pieces in the Playground
 
