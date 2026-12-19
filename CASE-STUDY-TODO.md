@@ -18,6 +18,20 @@ while drafting, flip that one rule to `display: inline`.)
 
 ---
 
+## 2026-12-19 — Home first impression: hero, case order, Today's Stock list fix
+
+- **Hero** now reads "Warm enough to use, credible enough to trust." (Kelly's own positioning line,
+  moved up from the About heading). The home About heading became "Making AI feel less like AI.",
+  also her own words from the About paragraph, so the two don't repeat.
+- **Case order:** 01 Scrim · 02 Today's Stock · 03 Health U · 04 Breathe With Me · 05 Performing
+  Wellness · 06 Asah. Asah moved last because it ended in May 2026 and Kelly's part was backend.
+  Each case page's eyebrow number and "Next case" link follow the new order; Asah is now the one
+  that points back to the work index.
+- **Bug fixed:** Today's Stock "The shape of an answer" list was a 2-column grid, so the text after
+  each `<strong>` fell into the 46px number column, one word per line. Now a block with the number
+  absolutely placed; checked at 1440px and 390px.
+- No inline notes added or resolved. Count stays 26.
+
 ## 2026-12-11 — About page and two Arduino pieces in the Playground
 
 - **New page `/about/`.** Copy approved by Kelly in chat: why AI/UX (Today's Stock, built for her mom), how she

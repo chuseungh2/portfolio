@@ -27,18 +27,19 @@ Read in this order. Each one tells you something the code can't:
 ```
 index.html                 home — hero, work index, about, playground, contact
 about/index.html           full About page (home About links here)
-asah/index.html            case 01 — AI business manager (hackathon → WIP product)
-health-u/index.html        case 02 — course project, design only
-scrim/index.html           case 03 — course project
-performing-wellness/       case 04 — research project, delivered as a client book
-todays-stock/              case 05 — Custom GPT built for Kelly's mom; no screens, by decision
+scrim/index.html           case 01 — course project
+todays-stock/              case 02 — Custom GPT built for Kelly's mom; no screens, by decision
+health-u/index.html        case 03 — course project, design only
+breathe-with-me/           case 04 — SCAD Hack IX, 3rd place
+performing-wellness/       case 05 — research project, delivered as a client book
+asah/index.html            case 06 — AI business manager (hackathon → ended May 2026)
 assets/css/styles.css      the entire stylesheet, all pages
 assets/js/main.js          the entire script
 assets/images/<case>/      per-case exported artifacts
 resume.pdf                 linked from the nav
 ```
 
-**Case 05 has no images, and that is deliberate.** Today's Stock shipped as a ChatGPT Custom
+**Case 02 (Today's Stock) has no images, and that is deliberate.** Today's Stock shipped as a ChatGPT Custom
 GPT — the project's central decision was *not* to build an interface, so there are no screens to
 export. Its artifacts are typeset instead: a forbidden/permitted vocabulary table, monospace
 `.spec-block` prompt strings, and an `.answer-steps` list, all styled in `styles.css` under the
