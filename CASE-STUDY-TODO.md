@@ -14,7 +14,24 @@ nothing gets lost in view-source. (Earlier there was a real bug where a duplicat
 rule made all of these visible to site visitors — that's fixed. If you ever want to see the notes
 while drafting, flip that one rule to `display: inline`.)
 
-**Current count: 26 notes** — home 0 · about 0 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 5.
+**Current count: 27 notes** — home 0 · about 0 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 5 · sneaky-cactus 1.
+
+---
+
+## 2026-12-19 — PAWSE and Sneaky Cactus get their own pages
+
+- **New pages `/pawse/` and `/sneaky-cactus/`**, linked from Playground cards 04 and 05 (the cards are links
+  again; `.is-static` is no longer used on the home page but the CSS rule stays for future physical pieces).
+  Lighter than a case study: hero lookbook, meta strip, five short sections, demo video, next-link.
+- Sources: Kelly's Google Drive, UXDG 325 Project 1 and 2 folders (lookbooks, demo videos, process books).
+  Videos re-encoded under 3 MB (`assets/video/pawse-demo.mp4`, cropped back to vertical; `cactus-demo.mp4`).
+- **Privacy:** the PAWSE cardboard photo was cropped so a classmate's face in the background is out of frame.
+  The roommate is not named on the site (the process book names her). Both demo videos show a person:
+  **Kelly to confirm they're OK being on the public site** (same as the Breathe With Me film).
+- **New inline note (1):** sneaky-cactus "My role". The process book lists Chanhwi Oh as Key; the page
+  describes everything as "we" until Kelly says what she owned. Count 26 → 27.
+- Each page has one "AI suggested / I changed" line: PAWSE (AI form renders → kept the barrier arm, dropped
+  the box), Sneaky Cactus (Meshy mesh → rebuilt the inside, split the head after the print).
 
 ---
 
@@ -440,7 +457,7 @@ Restore instructions are in an HTML comment at each spot in `index.html`:
 |---|---|
 | `assets/images/seunghee-portrait.jpg` | Home, About — the slot used to render an empty bordered box labelled `[ portrait placeholder ]`. **Also `/about/` hero** (restore comment there). |
 | `assets/images/about/knitting.jpg` | `/about/`, section 03 Off screen — one finished knitted piece. |
-| `assets/playground/` (PAWSE video or lookbook, Sneaky Cactus lookbook) | Home, Playground cards 04 and 05. Sources are in Kelly's Google Drive (UXDG 325 Project 1 and 2 folders). Video must be under 3.8 MB for web upload. |
+| ~~`assets/playground/`~~ | **Resolved 2026-12-19** — PAWSE and Sneaky Cactus now have pages with their media. |
 | ~~`assets/images/parents-gpt/`~~ | **Resolved 2026-08-28 — no longer needed.** The Parents' GPT teaser it belonged to is gone; the project shipped and became the full case at `/todays-stock/`, which deliberately has no images (see `CLAUDE.md`). |
 
 ### The Rhino playground card has nothing behind it

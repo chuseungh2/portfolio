@@ -27,6 +27,7 @@ Read in this order. Each one tells you something the code can't:
 ```
 index.html                 home — hero, work index, about, playground, contact
 about/index.html           full About page (home About links here)
+pawse/, sneaky-cactus/     Playground 04 and 05 — short project pages (lighter than a case study)
 asah/index.html            case 01 — AI business manager (hackathon → WIP product)
 health-u/index.html        case 02 — course project, design only
 scrim/index.html           case 03 — course project
