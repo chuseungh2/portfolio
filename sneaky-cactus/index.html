@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sneaky Cactus · Seunghee Chu</title>
+<meta name="description" content="Sneaky Cactus · a small plant that dances to music, but only when nobody's watching. A kinetic installation by Chanhwi Oh and Seunghee Chu.">
+<meta name="theme-color" content="#FAF6EC">
+<link rel="canonical" href="https://seungheechu.com/sneaky-cactus/">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sneaky Cactus · Seunghee Chu">
+<meta property="og:description" content="Sneaky Cactus · a small plant that dances to music, but only when nobody's watching. A kinetic installation by Chanhwi Oh and Seunghee Chu.">
+<meta property="og:url" content="https://seungheechu.com/sneaky-cactus/">
+<meta property="og:image" content="https://seungheechu.com/assets/images/sneaky-cactus/cactus-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-mark" href="../index.html#playground">
+      <span class="back">← Back to playground</span>Seunghee Chu
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="site-nav-links">
+      <a href="../index.html#work">Work</a>
+      <a href="../about/">About</a>
+      <a href="../index.html#playground">Playground</a>
+      <a href="../resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="wrap case-hero">
+    <div class="case-mark" aria-hidden="true" data-mark="home"></div>
+    <p class="case-eyebrow">Playground 05 / Kinetic installation · ESP32</p>
+    <h1>Sneaky Cactus</h1>
+    <p class="tagline">A small plant that dances to music, but only when nobody's watching.</p>
+
+    <figure class="case-hero-visual case-image-figure">
+      <img width="1600" height="900" fetchpriority="high" decoding="async" src="../assets/images/sneaky-cactus/cactus-hero.jpg" alt="Lookbook: a hand-painted green cactus with white marks, raised arms and a sleepy smile, standing in a woven basket. Dance. Freeze. Get caught." style="width:100%;height:auto">
+      <figcaption class="case-figure-caption">The finished cactus. Printed, painted by hand, and sitting in a woven base that hides the electronics.</figcaption>
+    </figure>
+
+    <dl class="case-meta-strip">
+      <div><dt>Type</dt><dd>Kinetic tabletop installation</dd></div>
+      <div><dt>Course</dt><dd>UXDG 325, Fall 2026</dd></div>
+      <div><dt>Team</dt><dd>Chanhwi Oh and Seunghee Chu</dd></div>
+      <div><dt>My role</dt><dd>Team of 2 <span class="inline-note">[Kelly: what did you own on the cactus? e.g. concept, form, painting, code, testing. The process book lists Chanhwi as Key.]</span></dd></div>
+      <div><dt>Hardware</dt><dd>XIAO ESP32S3 Sense, 2 servos, 3D-printed PLA</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">01</span>
+      <h2>The <em>brief</em></h2>
+    </div>
+    <div class="case-body">
+      <p>The Alternative Control project asked for a kinetic object driven by two inputs at once. It had to run without a computer attached and sit on a table at an exhibition, where a visitor should get the interaction from the movement alone.</p>
+      <p>We pitched three ideas: a drum robot that replays your footsteps, a baby mobile that moves only when the baby is awake, and a cactus that dances when you're not looking. We built the cactus, an ordinary object with a private life.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">02</span>
+      <h2>How it <em>works</em></h2>
+    </div>
+    <div class="case-body">
+      <p>Everything runs on one small board with its own camera and microphone. Two servos move the body, and the head and arms together.</p>
+      <ul>
+        <li><strong>Music, no face in view:</strong> it dances.</li>
+        <li><strong>A face appears:</strong> it freezes.</li>
+        <li><strong>Say "Hey" mid-dance:</strong> it's caught, and droops for a couple of seconds.</li>
+      </ul>
+      <figure class="case-image-figure">
+        <video controls playsinline preload="metadata" poster="../assets/images/sneaky-cactus/cactus-demo-poster.jpg" style="width:100%;height:auto;border-radius:8px" aria-label="Demo: the cactus dances to music while a person works at a laptop, then stops when she turns toward it.">
+          <source src="../assets/video/cactus-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption class="case-figure-caption">Live demo with original sound, about 30 seconds.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">03</span>
+      <h2>Trust the signal <em>you can read</em></h2>
+    </div>
+    <div class="case-body">
+      <p>The first version was a looking-away game: the cactus danced only while your head was turned. In testing, head direction worked in a narrow spot around 30 cm and came back "unknown" almost everywhere else.</p>
+      <p>We dropped direction and switched to presence. Any face in view stops the dance. The game is less subtle, but the rule is one a visitor can see for themselves: look at it and it stops.</p>
+      <p>The other two inputs got simpler through testing too. Music recognition started with registered songs and moved to a classifier that tells music from speech and noise, so any song works. The voice command went from "Got you" to "Hey cactus" and back to plain "Hey," after both false triggers and missed commands.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">04</span>
+      <h2>Making the <em>form</em></h2>
+    </div>
+    <div class="case-body">
+      <p>The shape started as a sketch and an AI-assisted reference, turned into a 3D mesh with Meshy. We split it into head, body and arms and hollowed the body. One small servo drives the head and both arms through a crank, a link and two cords.</p>
+      <p>The first printed head came out with supports inside that we couldn't reach. So we split the head front and back, added pins, and glued the halves together off the body.</p>
+      <p><strong>AI suggested / we changed.</strong> Meshy gave us a closed character that looked right. We kept its look and rebuilt everything inside for the linkage, and the print showed it couldn't be made as one piece.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">05</span>
+      <h2>What's still <em>open</em></h2>
+    </div>
+    <div class="case-body">
+      <p>The video is a demo, not a reliability test. "Hey" is sometimes missed under loud music, and any face-like shape, a bystander included, can stop the dance. Next we'd run face-stop trials at 50, 75 and 100 cm, count the misses, and test it running on its own power from a cold start.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-next">
+    <a href="../pawse/">
+      <div>
+        <p class="next-label">Also in playground →</p>
+        <h2>PAWSE</h2>
+        <p class="next-desc">A cat by my roommate's door that tells her whether the bathroom is free.</p>
+      </div>
+    </a>
+  </section>
+
+</main>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

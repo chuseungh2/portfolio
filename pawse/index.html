@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAWSE · Seunghee Chu</title>
+<meta name="description" content="PAWSE · a cat by my roommate's door that tells her whether the bathroom is free. An Arduino project by Seunghee Chu.">
+<meta name="theme-color" content="#FAF6EC">
+<link rel="canonical" href="https://seungheechu.com/pawse/">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="PAWSE · Seunghee Chu">
+<meta property="og:description" content="PAWSE · a cat by my roommate's door that tells her whether the bathroom is free. An Arduino project by Seunghee Chu.">
+<meta property="og:url" content="https://seungheechu.com/pawse/">
+<meta property="og:image" content="https://seungheechu.com/assets/images/pawse/pawse-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-mark" href="../index.html#playground">
+      <span class="back">← Back to playground</span>Seunghee Chu
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="site-nav-links">
+      <a href="../index.html#work">Work</a>
+      <a href="../about/">About</a>
+      <a href="../index.html#playground">Playground</a>
+      <a href="../resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="wrap case-hero">
+    <div class="case-mark" aria-hidden="true" data-mark="home"></div>
+    <p class="case-eyebrow">Playground 04 / Physical computing · Arduino</p>
+    <h1>PAWSE</h1>
+    <p class="tagline">A cat by my roommate's door that tells her whether the bathroom is free.</p>
+
+    <figure class="case-hero-visual case-image-figure">
+      <img width="1600" height="900" fetchpriority="high" decoding="async" src="../assets/images/pawse/pawse-hero.jpg" alt="Lookbook: a black 3D-printed cat with a raised tail, and a black paw-print box mounted in a bathroom. Go: tail up and green light. Wait: tail down and red light." style="width:100%;height:auto">
+      <figcaption class="case-figure-caption">The project lookbook. The paw reads the bathroom light; the cat answers at her door.</figcaption>
+    </figure>
+
+    <dl class="case-meta-strip">
+      <div><dt>Type</dt><dd>Two-part interactive object</dd></div>
+      <div><dt>Course</dt><dd>UXDG 325, Fall 2026</dd></div>
+      <div><dt>My role</dt><dd>Solo: concept, electronics, code, 3D printing</dd></div>
+      <div><dt>Hardware</dt><dd>2 Arduino UNO, nRF24L01+ radios, servo, buzzer</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">01</span>
+      <h2>The <em>observation</em></h2>
+    </div>
+    <div class="case-body">
+      <p>The brief asked for an interactive object for one specific person. The input had to respond to something I'd watched them do, and the output had to feel like them.</p>
+      <p>I designed for my roommate. Our bathroom has two doors, and from her room she can't tell if it's in use. So she'd walk out, find it taken, and go back to her desk. She works long hours, loves cats, and likes her day to run on schedule.</p>
+      <p>I sketched three ideas: a bathroom-status light, a posture reminder by her monitor, and a curtain that closes itself behind her. The bathroom one was a problem she ran into every day, so I built that.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">02</span>
+      <h2>How it <em>works</em></h2>
+    </div>
+    <div class="case-body">
+      <p>Two units talk over radio. A paw-shaped box in the bathroom reads the light. A cat by her bedroom door waits, and when she walks within about 50 cm, it answers.</p>
+      <ul>
+        <li><strong>Free:</strong> green nose, tail stays up, a rising "correct answer" chime and a short meow.</li>
+        <li><strong>Taken:</strong> red nose, the tail lowers like a gate, a teasing "wah-wah-wah" and the same meow.</li>
+      </ul>
+      <figure class="case-image-figure is-phone">
+        <video controls playsinline preload="metadata" poster="../assets/images/pawse/pawse-demo-poster.jpg" style="width:100%;height:auto;border-radius:8px" aria-label="Demo: the bathroom light goes on and the cat shows red; the light goes off and the cat shows green.">
+          <source src="../assets/video/pawse-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption class="case-figure-caption">Demo in our apartment, about 25 seconds. Sound on for the chimes.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">03</span>
+      <h2>From a gate <em>to a cat</em></h2>
+    </div>
+    <div class="case-body">
+      <p>Before the cat, I compared form directions with AI-generated concept renders: box "gatekeepers" with a striped barrier arm, and low creatures whose tail is the barrier. My rule was practical before pretty. The sensor has to face her path, and the arm has to cross it.</p>
+      <figure class="case-image-figure">
+        <img width="1600" height="576" loading="lazy" decoding="async" src="../assets/images/pawse/pawse-form.jpg" alt="Left: three AI-generated box characters with striped barrier arms. Right: a cardboard box taped in blue with an ultrasonic sensor on the front and a stick arm." style="width:100%;height:auto">
+        <figcaption class="case-figure-caption">Left: AI-generated form studies I used to compare directions. Right: the cardboard gate I built to place the sensor and arm.</figcaption>
+      </figure>
+      <p>The cardboard gate proved the layout. Then I kept the barrier and swapped the box for a cat, since she loves cats, so the tail became the arm that lowers in front of her. The bathroom unit became a matching paw. The name is <em>paws</em> plus <em>pause</em>.</p>
+      <p><strong>AI suggested / I changed.</strong> The renders gave me three box characters to react to quickly. I kept one idea from them, the barrier arm, and dropped the box.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">04</span>
+      <h2>Building <em>it</em></h2>
+    </div>
+    <div class="case-body">
+      <p>I tested one part at a time before anything went into the shell: LED, buzzer, distance sensor, light sensor, then the radio link between the two Arduinos. Two bugs taught me the most.</p>
+      <ul>
+        <li><strong>The cat stopped reacting the second time someone walked up.</strong> With nothing in front of it, the sensor still read 52–57 cm, so it never passed my 65 cm reset. I added debug messages to watch the sensor state, retuned the distances, and settled on 50 cm to trigger and 65 cm to reset at the doorway.</li>
+        <li><strong>I wired my own servo backwards</strong> right before the prototype review. It got hot and smelled burnt, so I switched to the kit's smaller servo and gave it its own 5 V supply. Sharing ground with the Arduino stopped the twitching.</li>
+      </ul>
+      <figure class="case-image-figure">
+        <img width="1374" height="900" loading="lazy" decoding="async" src="../assets/images/pawse/pawse-leds.jpg" alt="Two bench photos of a breadboard circuit, one with a green LED lit and one with a red LED lit." style="width:100%;height:auto">
+        <figcaption class="case-figure-caption">Bench tests: green for free, red for taken.</figcaption>
+      </figure>
+      <p>The cat shell started as a 3D model generated from an image. I added sensor holes, an RGB nose and a servo mount, and turned the head 30° toward her path. I printed it at 70% to fit the printer, but kept the hardware openings full size.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-section">
+    <div class="case-section-head">
+      <span class="num">05</span>
+      <h2>What I'd <em>change</em></h2>
+    </div>
+    <div class="case-body">
+      <p>The circuit took more room than I planned for. Fitting it inside a 70% cat with the jumper wires still connected was the hardest part of assembly. Next time I'd design the enclosure around the fully wired circuit, and leave more time for printing.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-next">
+    <a href="../sneaky-cactus/">
+      <div>
+        <p class="next-label">Next in playground →</p>
+        <h2>Sneaky Cactus</h2>
+        <p class="next-desc">A small plant that dances to music, but only when nobody's watching.</p>
+      </div>
+    </a>
+  </section>
+
+</main>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
