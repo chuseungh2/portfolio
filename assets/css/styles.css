@@ -1428,11 +1428,10 @@ figure.is-portrait { max-width: 420px; }
 }
 .answer-steps li {
   counter-increment: beat;
-  display: grid;
-  grid-template-columns: 46px 1fr;
-  gap: 16px;
-  align-items: baseline;
-  padding: 14px 0;
+  /* block + absolutely placed number: a grid here put the text after <strong>
+     into its own row under the 46px number column, one word per line */
+  position: relative;
+  padding: 14px 0 14px 62px;
   border-bottom: 1px solid var(--grid);
   font-size: 16px;
   line-height: 1.6;
@@ -1440,6 +1439,9 @@ figure.is-portrait { max-width: 420px; }
 }
 .answer-steps li::before {
   content: counter(beat, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 19px;
   font-family: var(--mono);
   font-size: 11px;
   letter-spacing: .12em;
@@ -1545,7 +1547,7 @@ figure.is-portrait { max-width: 420px; }
   .case-next .next-thumb { display: none; }
   .teaser-grid { grid-template-columns: 1fr; gap: 28px; }
   .artifact-portrait { max-width: 320px; }
-  .answer-steps li { grid-template-columns: 34px 1fr; gap: 12px; }
+  .answer-steps li { padding-left: 46px; }
   .case-body blockquote.is-bilingual { max-width: none; font-size: 19px; }
 }
 
