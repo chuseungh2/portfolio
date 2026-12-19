@@ -27,7 +27,7 @@ while drafting, flip that one rule to `display: inline`.)
   Videos re-encoded under 3 MB (`assets/video/pawse-demo.mp4`, cropped back to vertical; `cactus-demo.mp4`).
 - **Privacy:** the PAWSE cardboard photo was cropped so a classmate's face in the background is out of frame.
   The roommate is not named on the site (the process book names her). Both demo videos show a person:
-  **Kelly to confirm they're OK being on the public site** (same as the Breathe With Me film).
+  **Kelly confirmed 2026-12-19 that both are OK being on the public site.** Videos stay.
 - **Sneaky Cactus role — resolved the same day.** Kelly: it was a true team project, and both of them did
   every part together (idea, making, and the rest). "My role" now reads "Equal partner: idea, design and build,
   all shared". The "(Key)" next to Chanhwi's name in the process book is not a lead role. The page keeps "we"
