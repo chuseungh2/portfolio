@@ -679,6 +679,22 @@ a.work-row:hover .row-thumb { transform: scale(1.02); }
   letter-spacing: -.025em;
   max-width: 14ch;
 }
+/* About page: three crochet photos in a row (3:4 each) */
+.about-crochet-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.about-crochet-row img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+@media (max-width: 480px) { .about-crochet-row { gap: 6px; } }
+
 /* About page: one plain line under "Let's talk." */
 .about-contact-note {
   margin-top: 28px;
