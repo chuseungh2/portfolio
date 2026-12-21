@@ -48,6 +48,12 @@ export. Its artifacts are typeset instead: a forbidden/permitted vocabulary tabl
 "Today's Stock — typeset artifacts" heading. Do not "fix" this by mocking up fake screens; the
 absence is argued for in Decision 01 on the page itself.
 
+**One exception, approved by Kelly on 2026-12-21:** `07 Outcome` shows her mom's real v1.3
+KakaoTalk reply (`assets/images/todays-stock/ts-v13-kakao-feedback.jpg`) next to the quotes it
+backs. It is evidence of the result, not a screen of the product. The other captures in the
+`todays-stock` repo were left out on purpose: one shows real holdings (the page hides them as
+[종목]), and the photo of her using it shows her face.
+
 (It replaced the disabled "Parents' GPT" placeholder row on 2026-08-28 — same project, renamed,
 promoted from teaser to full case. Copy source: `../content-todays-stock.md`.)
 

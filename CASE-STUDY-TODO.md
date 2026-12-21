@@ -17,6 +17,20 @@ verbatim into the table below, each with its page and section, so nothing was lo
 
 ---
 
+## 2026-12-21 (later) — Today's Stock: the v1.3 KakaoTalk reply as evidence
+
+- Kelly approved adding **one** real capture to `07 Outcome`, right after the two Test 3 quotes:
+  `kakao_feedback_3.jpg` from the public `todays-stock` repo, saved as
+  `assets/images/todays-stock/ts-v13-kakao-feedback.jpg` (1266×880, `figure.is-chat`, max 560px).
+  It shows only the "엄마" label and the two messages already quoted.
+- **Not used:** `kakao_feedback_1/2` (the GPT answers in them name real holdings, which the page hides
+  as [종목]) and `mom_using_gpt.jpg` (her face). The no-screens decision in `CLAUDE.md` still stands;
+  this is evidence of the result, and `CLAUDE.md` now records the exception.
+- Home order unchanged (Breathe With Me first): one evidence image doesn't change that the page is
+  mostly text. CSS/JS version bumped to `v=20261221b`.
+
+---
+
 ## 2026-12-21 — Home and case pages compared against hired portfolios, then tightened
 
 Kelly compared the site with four portfolios that recruiters rate well (Devayani Gadgil, Suleyman
