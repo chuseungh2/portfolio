@@ -7,14 +7,94 @@ Ordered by priority — top items matter most.
 > guessing) are not in this file — they're in **`docs/NEEDS_MY_VERIFICATION.md`** in the
 > project root, one entry each with the conflicting versions side by side.
 
-These also live in the HTML itself, as `<span class="inline-note">[Kelly: ...]</span>` right next
-to where they belong — that markup is hidden on the live site (`.inline-note { display: none; }`
-in `assets/css/styles.css`), so it's easy to forget it's there. This file is the visible index so
-nothing gets lost in view-source. (Earlier there was a real bug where a duplicate `.inline-note`
-rule made all of these visible to site visitors — that's fixed. If you ever want to see the notes
-while drafting, flip that one rule to `display: inline`.)
+**Since 2026-12-21 the open questions live only in this file, not in the HTML.** The site's source
+is public, and a reviewer who opens view-source was seeing 26 `[Kelly: …]` notes. They were moved
+verbatim into the table below, each with its page and section, so nothing was lost. Don't add new
+`.inline-note` spans; add a row here instead. (The `.inline-note { display: none; }` rule stays in
+`styles.css`, so an old note that slips back in is still hidden.)
 
-**Current count: 26 notes** — home 0 · about 0 · asah 3 · health-u 1 · scrim 2 · performing-wellness 10 · todays-stock 5 · breathe-with-me 5 · sneaky-cactus 0.
+**Current count: 0 notes in the HTML · 29 open questions in the table below (26 moved out of the HTML, 3 new).**
+
+---
+
+## 2026-12-21 — Home and case pages compared against hired portfolios, then tightened
+
+Kelly compared the site with four portfolios that recruiters rate well (Devayani Gadgil, Suleyman
+Sarigoz, Elly Hsieh, Gloria Ha) and approved a fix list. Applied:
+
+- **Home work index:** three featured cases, then "More work". Order: 01 Breathe With Me · 02 Today's
+  Stock · 03 Scrim · 04 Health U · 05 Performing Wellness · 06 Asah. Breathe With Me leads because it is the
+  one case with screens, a result and a lead role all in place today. Every case page's eyebrow number and
+  "Next case" link follow this order; Asah still points back to the work index.
+  - **When to swap 01 and 02:** if Today's Stock ever gets real evidence images (see "Not done" below),
+    move it to 01. Scrim can move up after the five-person usability test.
+- **Thumbnails are real work now** (`assets/images/home/thumb-*.jpg`, 1200×900, built from the screens
+  already on each case page, on that case's old tone colour). **Today's Stock still has no screenshot:** its
+  thumb sets three real conversation starters as type, in line with the no-screens decision in `CLAUDE.md`.
+- **Result line** on the Breathe With Me and Today's Stock rows (each case's own Result cell). Not on Scrim:
+  its result rests on one tester.
+- **Hero:** same headline at the same size; height trimmed so "Selected work" starts on the first screen.
+  Sub-line: "UX design student at SCAD / AI/UX · Seeking a Summer 2027 internship". Scroll cue removed.
+- **Closing:** "Let's talk." plus "I'm looking for a UX internship for Summer 2027."
+- **Playground:** Rhino "coming soon" card commented out (restore markup is in the comment); PAWSE and
+  Sneaky Cactus are now 03 and 04, their page eyebrows too; grid is 2×2.
+- **Performing Wellness home pill:** "cultural probes" removed (the probe was never fielded, see the
+  2026-08-28 correction); now "Team of 4 · 40 interviews, 27-spread client book".
+- **Case pages:** the four-cell TL;DR now comes before the hero image, and the hero image sits in its own
+  `.case-hero-media` section capped near one screen. Scrim and Health U heroes are now the landscape
+  composites `scrim-hero-trio.jpg` / `healthu-hero-pair.jpg` (same screens as the thumbs) instead of one
+  very tall phone. Landscape figures and the persona stack in narrow text sections may run wider than the
+  text measure on desktop. Text column width is unchanged; no sidebar was added (Kelly's call: revisit later).
+- **Trimmed, delete-only:** Scrim Context (the "getting worse at once" trend claim, which single-year figures
+  can't support, a not-X-but-Y line, the Constraints line that repeated the meta strip) and Research (the
+  repeated statistics). Scrim's competitor paragraph became a three-row table built only from what the
+  paragraph said; the persona cards moved up from 5a into Research and replaced the long persona list.
+  Today's Stock: a Context paragraph that Research finding 1 repeats. Performing Wellness: one summary
+  line, one paragraph of stats that the spread right below already shows, one closing line. Health U: one
+  filler sentence. Decisions, Outcome and Reflection were not touched anywhere.
+- **Fixes:** Health U Result no longer mentions the grade (the no-grades call from 2026-08-28 had missed this
+  cell). Scrim My role said Asah was where Kelly "led the backend" and that every Asah screen was hers; now
+  "built the backend with a teammate" and the shared-screens claim names Health U only. Scrim before/after
+  captions now say "Before tapping Join / After tapping Join". "kick-box" → "kickboxing" in an alt text.
+  Breathe With Me links Hick's law to lawsofux.com.
+- **Not done, waiting on Kelly:** Today's Stock evidence images (KakaoTalk captures are real evidence, not
+  mock screens, but adding them reverses the documented no-images decision, so it needs Kelly's yes),
+  the duplicate Event Detail / Home screens on Scrim and the duplicate dashboard on Health U (each copy has a
+  different job: walkthrough vs. before/after or hero), and every content question in the table below.
+
+### Open questions (moved out of the HTML 2026-12-21)
+
+| Page | Section | Question |
+|---|---|---|
+| scrim | 04 Goal | [Kelly: this is my read of your implicit success bar, built from your own copy in Decisions 01-03 — confirm it's right or rewrite it. If the final critique set a more specific bar (a rubric, a professor's stated expectation), that's worth naming here instead.] |
+| scrim | 07 Outcome | [Kelly: worth naming which features the critique actually singled out, if you remember — that's a stronger sentence than the general one above. Also still open: was there a second testing round between midterm and final, and if so what came out of it? And if the actual too-quiet confirmation screen still exists in Figma's version history, export it as scrim-event-joined-before.png and I'll swap it in here for a true before/after of the fix itself; right now this pair shows pre-tap → post-tap of the current design, not the original broken state.] |
+| todays-stock | top (hero / snapshot) | [Kelly: start date — replace this dd with e.g. "Apr – May 2026"] |
+| todays-stock | top (hero / snapshot) | [Kelly: class name/number and professor — e.g. "AI 201, Prof. ___"] |
+| todays-stock | 01 Context & problem | [Kelly: class timeline or any other course constraints worth naming here] |
+| todays-stock | 03 Research | [Kelly: two re-interview quotes in your research notes are marked paraphrased rather than verbatim, so they are deliberately not quoted anywhere on this page. If you have the exact wording, they'd strengthen this section.] |
+| todays-stock | 06 The design | [Kelly: the third starter names a specific holding in the real build; it's shown as [종목] here per the privacy call. Confirm, or give a generic phrasing you'd rather use.] |
+| health-u | 07 Outcome | [Kelly: worth naming which features the professor actually singled out, if you remember — that's a stronger sentence than the general one above.] |
+| breathe-with-me | 01 Context & problem | [Kelly: how long was the hackathon (24h, a weekend)? And how many teams entered, if you know?] |
+| breathe-with-me | 04 Goal | [Kelly: this is my read of the goal from the prompt and your slides. Change it if your team set a different bar.] |
+| breathe-with-me | 05 ★ Decisions & tradeoffs | [Kelly: confirm the three-activity limit was a deliberate choice for this reason. If it wasn't, delete that paragraph.] |
+| breathe-with-me | 05 ★ Decisions & tradeoffs | [Kelly: is the screen below the one people see when they leave, or the Talk button's screen? If you have a capture of the exit message, add it here.] |
+| breathe-with-me | 08 Reflection | [Kelly: these two lines are my read. Rewrite them in your words, and add what was hardest about leading the team of six.] |
+| performing-wellness | 01 Context & problem | [Kelly: the willingness-to-pay figure above is a millennial stat, not Gen Z — if the team's actual proposal doc had a Gen-Z-specific number for this, swap it in; otherwise "millennials" reads as accurate framing for the pre-pivot direction.] |
+| performing-wellness | 01 Context & problem | [Kelly: send the full-size "Green Generation, Grey Choices" screenshot and I'll uncomment the figure above — save it to assets/images/performing-wellness/pw-early-direction.png.] |
+| performing-wellness | 01 Context & problem | [Kelly: checked 2026-08-27 — the client book itself doesn't cite a source for any of the 76/68/72/64/61/46/81/74/70% figures on this spread (it just says "Research shows that…"), so I couldn't verify or attribute them independently; I kept them because they're the numbers in the actual spread shown above, and changing them would put the copy at odds with the image. Section 03 below names McKinsey/Pew/UNICEF/Cybersmile as secondary sources generally — if you or the team have notes on which figure came from which source, send them and I'll add footnotes.] |
+| performing-wellness | 02 My role | [Kelly: two things would strengthen this section a lot, and only you know them — (1) roughly how many people did you have to reach out to, to land the full pool? A ratio like "reached ~120 to schedule 40" is the kind of concrete number recruiters read as real. (2) Did anything go wrong in recruiting or scheduling — no-shows, a skewed first wave you had to correct for? A recovered mistake is worth more here than a clean number.] |
+| performing-wellness | 04 Goal | [Kelly: this is my reconstruction of the implicit bar, built backwards from how the book is actually structured (the fact that it ends in six named opportunity areas rather than a summary). If the course set an explicit rubric or the professor stated a different standard, name that instead — it beats my inference.] |
+| performing-wellness | 05 ★ Decisions & tradeoffs | [Kelly: why didn't the probe get fielded — time, scope, the professor's call, IRB/consent, something else? One clause naming the real reason would make this paragraph much stronger. I deliberately left it out rather than guess.] |
+| performing-wellness | 05 ★ Decisions & tradeoffs | [Kelly: I've written this section at the level of "decisions the study made," since the proposal doc assigns the research plan to Bailee and I don't know who specifically wrote the discussion guide or proposed the probe. Decision 01 is unambiguously yours (recruiting was your role), and you ran interviews under 02 and 03's questions same as everyone else. If you personally proposed the probe or wrote either quoted question, tell me and I'll attribute it to you directly — right now this is the defensible shared-team framing.] |
+| performing-wellness | 06 The synthesis & the book | [Kelly: save the Private Wellness affinity-wall screenshot you sent as assets/images/performing-wellness/pw-affinity-wall.png (exact filename) and I'll uncomment the figure above — it's currently commented out so nothing looks broken.] |
+| performing-wellness | 06 The synthesis & the book | [Kelly: confirm this framing reads right — that Sensory Cues was never meant to be filled in for this assignment, versus something the team ran out of time for. If it's the latter, say so and I'll adjust the wording.] |
+| performing-wellness | 07 Outcome | [Kelly: how did the final presentation/critique go — professor feedback, class response? I've already used the probe-plan doc you sent (Decision 03); the affinity-wall figure in 6a is still commented out, waiting on a readable screenshot — if you have a shot of the team presenting, that'd be a good addition here too.] |
+| asah | 04 Goal | [Kelly: once there's real usage, replace this with an actual measurable bar — activation rate, retention, something a number can hit.] |
+| asah | 09 Reflection | [Kelly: this is your friend's story, so check the wording — I wrote it from what you told me and kept it short on purpose. Change anything that isn't right.] |
+| asah | 09 Reflection | [Kelly: add the reasons you decided not to launch. Said plainly, they make a strong ending for this case.] |
+| breathe-with-me | 05 Decisions | (new) ChatGPT suggested six calming activities (Figma "GPT Responses"); the team used three. Why those three? This would be the page's "AI suggested / we changed" line. |
+| scrim | 08 Reflection | (new) "What I'd do differently" lists new features. What would you do differently in the process itself? |
+| asah | meta strip | (new) Start date: résumé says Mar 2026, the page says Feb 2026. Which is right? |
 
 ---
 

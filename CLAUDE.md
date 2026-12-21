@@ -27,16 +27,17 @@ Read in this order. Each one tells you something the code can't:
 ```
 index.html                 home — hero, work index, about, playground, contact
 about/index.html           full About page (home About links here)
-pawse/, sneaky-cactus/     Playground 04 and 05 — short project pages (lighter than a case study)
-scrim/index.html           case 01 — course project
-todays-stock/              case 02 — Custom GPT built for Kelly's mom; no screens, by decision
-health-u/index.html        case 03 — course project, design only
-breathe-with-me/           case 04 — SCAD Hack IX, 3rd place
+pawse/, sneaky-cactus/     Playground 03 and 04 — short project pages (lighter than a case study)
+breathe-with-me/           case 01 (featured) — SCAD Hack IX, 3rd place
+todays-stock/              case 02 (featured) — Custom GPT built for Kelly's mom; no screens, by decision
+scrim/index.html           case 03 (featured) — course project
+health-u/index.html        case 04 — course project, design only
 performing-wellness/       case 05 — research project, delivered as a client book
 asah/index.html            case 06 — AI business manager (hackathon → ended May 2026)
 assets/css/styles.css      the entire stylesheet, all pages
 assets/js/main.js          the entire script
 assets/images/<case>/      per-case exported artifacts
+assets/images/home/        home thumbnails (1200×900), composed from the case screens
 resume.pdf                 linked from the nav
 ```
 
@@ -72,9 +73,15 @@ table in `CASE-STUDY-TODO.md` for the ones currently parked.
 
 ## Conventions that aren't obvious from the code
 
-### `.inline-note` — the TODO markup
+### Open questions live in `CASE-STUDY-TODO.md`, not in the HTML (since 2026-12-21)
 
-Open questions live in the HTML itself, right where they belong:
+The site's source is public, so `[Kelly: …]` notes are no longer kept in the pages. Add a row to the
+"Open questions" table in `CASE-STUDY-TODO.md` (page, section, question) instead. The history below is
+kept because the CSS rule is still there as a safety net.
+
+### `.inline-note` — the old TODO markup
+
+Open questions used to live in the HTML itself, right where they belong:
 
 ```html
 <span class="inline-note">[Kelly: which professor taught this?]</span>

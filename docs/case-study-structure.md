@@ -27,6 +27,11 @@ before scrolling. Keep each cell to one or two short sentences; the Result cell 
 changed or what was observed (a prize, a test finding, a user's words), never a description of the
 product. Take every line from the page's own sections.
 
+**The hero image comes after the TL;DR** (2026-12-21), in its own `.case-hero-media` section, capped
+near one screen tall. Order at the top of every case: eyebrow → title → tagline → meta strip → four
+cells → hero image. Phone-only heroes use a landscape composite of two or three screens rather than
+one tall phone.
+
 **★ `Decisions & tradeoffs` is the headline section.** It's where constraint-driven judgment
 gets shown, which is the highest-value thing a design portfolio can demonstrate. Everything
 else exists to set it up or follow through on it. Give it the most room.

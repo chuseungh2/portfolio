@@ -50,10 +50,6 @@
     <h1>Asah</h1>
     <p class="tagline">An AI business manager for founders who'd rather build than manage.</p>
 
-    <figure class="case-hero-visual case-image-figure">
-      <img width="2880" height="2048" fetchpriority="high" decoding="async" src="../assets/images/asah/asah-hero.png" alt="Asah's home screen: a greeting, a status update offered, and a chat box, instead of a dashboard." style="width:100%;height:auto">
-      <figcaption class="case-figure-caption">The first thing a founder sees: a manager with a status update ready and a real question to answer, not a dashboard.</figcaption>
-    </figure>
 
     <dl class="case-meta-strip">
       <div><dt>Type</dt><dd>Web app</dd></div>
@@ -83,6 +79,13 @@
       <p class="snap-label">Result</p>
       <p>Stopped before launch in May 2026. Friends who tried it called it beginner-friendly, unprompted.</p>
     </div>
+  </section>
+
+  <section class="wrap case-hero-media">
+    <figure class="case-hero-visual case-image-figure">
+      <img width="2880" height="2048" fetchpriority="high" decoding="async" src="../assets/images/asah/asah-hero.png" alt="Asah's home screen: a greeting, a status update offered, and a chat box, instead of a dashboard." style="width:100%;height:auto">
+      <figcaption class="case-figure-caption">The first thing a founder sees: a manager with a status update ready and a real question to answer, not a dashboard.</figcaption>
+    </figure>
   </section>
 
   <section class="wrap case-section">
@@ -142,7 +145,6 @@
     </div>
     <div class="case-body">
       <p>With no shipped product and no users, the only test available was one the concept had to pass on its own: <strong>could someone who has never touched an AI agent hire one, trust it, and rely on it, without opening a configuration screen or writing a line of code?</strong> Every decision below was run against that question.</p>
-      <p><span class="inline-note">[Kelly: once there's real usage, replace this with an actual measurable bar — activation rate, retention, something a number can hit.]</span></p>
     </div>
   </section>
 
@@ -201,7 +203,7 @@
               <img width="2880" height="2048" loading="lazy" decoding="async" src="../assets/images/asah/asah-agent-hub.png" alt="The agent hub: a grid of six agents, each with a coloured blob character, a name, the studio that made it, a short description of what it does, and a Hire to Team button." style="width:100%;height:auto">
               <figcaption class="case-figure-caption">Hiring reads like hiring: a face, a role, and what they'd own, before any mention of what the thing technically is.</figcaption>
             </figure>
-            <!-- TODO(Kelly): the trait-radar panel that belongs here isn't exported yet.
+            <!-- TODO: the trait-radar panel that belongs here isn't exported yet.
                  It's the expanded preview that opens from "View Details" on the grid above —
                  a five-axis radar (Domain Expertise / Autonomy Level / Human Interaction /
                  Data Dependency / Reasoning Complexity) beside the agent's quote and tags.
@@ -239,7 +241,7 @@
       <p><strong>RAG, where it stands honestly.</strong> The knowledge layer was mid-rebuild when we stopped: Postgres with pgvector, documents chunked and embedded, retrieved before an agent answers, and it wasn't finished. The hackathon version had a working version of exactly this for a different job: scanning uploaded contracts for risk, with a jurisdiction-rules fallback so an empty search still returned something grounded. That was the bar the rebuild was aimed at, not a hypothetical.</p>
       <p><strong>What never got built.</strong> The verification loop that "Asah supervises agents" implies, one agent's output getting checked before a user sees it. The contract has room for it (that's what the <code>uncertain</code> status is for), but nothing assigned it automatically. That gap was still open when the project ended.</p>
       <p><strong>Stack:</strong> Vite + React + TypeScript on the frontend; Python (FastAPI) for the agent backends; storage partway through a move from local-only to Supabase (Postgres with row-level security, plus pgvector for the RAG rebuild above).</p>
-      <!-- TODO(Kelly): a Research report card would show the "don't guess" rule as visible
+      <!-- TODO: a Research report card would show the "don't guess" rule as visible
            interface — confidence labels (high/medium/low/unverified), the coloured dot ahead
            of each claim, numbers set in the brand colour, and citations folded under the claim.
            It needs the Research FastAPI backend running and a real report run, which costs
@@ -312,7 +314,7 @@
       <h2><em>Reflection</em></h2>
     </div>
     <div class="case-body">
-      <p><strong>Why this problem.</strong> A friend of mine wanted to start a business. What stopped them wasn't the idea. It was everything around it: realizing that having a company means running one, and that the running doesn't stop. They gave it up. What stayed with me was the loss in that, and how ordinary it is. Asah is aimed at the wall they hit. <span class="inline-note">[Kelly: this is your friend's story, so check the wording — I wrote it from what you told me and kept it short on purpose. Change anything that isn't right.]</span></p>
+      <p><strong>Why this problem.</strong> A friend of mine wanted to start a business. What stopped them wasn't the idea. It was everything around it: realizing that having a company means running one, and that the running doesn't stop. They gave it up. What stayed with me was the loss in that, and how ordinary it is. Asah is aimed at the wall they hit.</p>
       <p><strong>What went well.</strong> The pivot. Being willing to say "the audience isn't clear enough, and we don't look different enough" about our own finished submission is the decision the rest of the project rests on.</p>
       <p><strong>What was hardest.</strong> Connecting the backend to the frontend. This was my first time doing backend at all: API keys, wiring the app to AWS, getting Amazon Nova to return the right kind of response were all new, and the seams between systems were where the hard parts lived. The knowledge layer was shared work with a teammate, built with AI assistance on both sides; the end-to-end connection is the piece I can point to as mine. I leaned on AI-assisted coding heavily, but the design of what to ask for, and the responsibility for whether the answer was right, was mine.</p>
       <p><strong>What I'd do differently.</strong> The Office, where the user sees their hired agents, works, but it could feel more like an actual 2D office. I'd push the characters further: have them visibly <em>doing</em> the work, not just standing there. The metaphor we chose was the right one; I'd just commit to it harder.</p>
@@ -320,7 +322,7 @@
         <img width="2880" height="2048" loading="lazy" decoding="async" src="../assets/images/asah/asah-office.png" alt="The Office view: four department cards (Leadership, Strategy, Marketing, Operations) each holding one agent with its current task and a progress bar." style="width:100%;height:auto">
         <figcaption class="case-figure-caption">Why this sits here and not in the section above: the departments and the work are real, but the characters are listed rather than shown working.</figcaption>
       </figure>
-      <p><strong>Where it ended.</strong> We kept building through May 2026, then decided not to launch. <span class="inline-note">[Kelly: add the reasons you decided not to launch. Said plainly, they make a strong ending for this case.]</span></p>
+      <p><strong>Where it ended.</strong> We kept building through May 2026, then decided not to launch.</p>
     </div>
   </section>
 

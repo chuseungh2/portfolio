@@ -52,11 +52,11 @@
     <dl class="case-meta-strip">
       <div><dt>Type</dt><dd>ChatGPT Custom GPT, no custom interface, by decision</dd></div>
       <div><dt>Status</dt><dd>Shipped and in daily use</dd></div>
-      <div><dt>Timeline</dt><dd>Through May 2026<span class="inline-note"> [Kelly: start date — replace this dd with e.g. "Apr – May 2026"]</span></dd></div>
+      <div><dt>Timeline</dt><dd>Through May 2026</dd></div>
       <div><dt>My role</dt><dd>Solo: research, conversation design, system prompt, testing</dd></div>
       <div><dt>Tools</dt><dd>ChatGPT Custom GPT builder</dd></div>
       <div><dt>User</dt><dd>My mom</dd></div>
-      <div><dt>Context</dt><dd><span class="inline-note">[Kelly: class name/number and professor — e.g. "AI 201, Prof. ___"]</span>AI 201, Project 3</dd></div>
+      <div><dt>Context</dt><dd>AI 201, Project 3</dd></div>
     </dl>
   </section>
 
@@ -87,10 +87,9 @@
     <div class="case-body">
       <p>My mom is a Korean woman in her 50s who started learning about stocks to build financial independence. Every day she has time, she watches Korean stock YouTube channels, joins investment livestreams, and reads the news: hours of manual research, repeated daily, to assemble a picture that goes stale overnight.</p>
       <p>She knows AI is powerful. But it read as something for a younger generation, not for her, so she stuck to what felt familiar. When she did try ChatGPT for stocks, it told her "investment decisions are yours to make," and she walked away with nothing. That wasn't the first time: she'd once asked it to find her the cheapest flight and gotten the same kind of answer: figure it out yourself. After that she stopped bringing it anything open-ended.</p>
-      <p>The thing is, she isn't someone who can't use AI. She already uses ChatGPT successfully at the doctor's office, asking it to help explain her symptoms in English. That works because the task is bounded and clear: one question, one answer, nothing to configure. Stock analysis is open-ended, and no one had ever set the tool up for that shape of task.</p>
       <p><strong>I started this project intending to build her a product.</strong> That intention is what the research took apart. See <strong>03 Research</strong> and <strong>Decision 01</strong>.</p>
       <p><strong>Who it's for:</strong> my mom, specifically. Not a persona standing in for "users in their 50s."</p>
-      <p><strong>Constraints:</strong> U.S. market news arrives in English, which is a wall for her. Under Korean financial law, an AI assistant cannot give unlicensed buy/sell/timing advice, full stop, regardless of how it's framed. And whatever I built had to cost $0 permanently and survive past the end of the project. <span class="inline-note">[Kelly: class timeline or any other course constraints worth naming here]</span></p>
+      <p><strong>Constraints:</strong> U.S. market news arrives in English, which is a wall for her. Under Korean financial law, an AI assistant cannot give unlicensed buy/sell/timing advice, full stop, regardless of how it's framed. And whatever I built had to cost $0 permanently and survive past the end of the project.</p>
       <p class="case-note">One term, if this is unfamiliar: a <strong>Custom GPT</strong> is a configured version of ChatGPT: a system prompt, a few settings, and a shareable link. It runs inside the ChatGPT app the user already has. There is no separate app to install and no interface to design, which is exactly why it fit here.</p>
     </div>
   </section>
@@ -125,7 +124,6 @@
         <li><strong>Chat, not voice: interview data beat my own assumption.</strong> My first draft of the platform rationale listed voice mode as an advantage for an older user. She told me directly: chat is more comfortable. She's never used voice mode. I dropped it from the plan entirely.</li>
         <li><strong>"Decide for yourself" isn't help, even when it's correct.</strong> What she actually wanted turned out to be two specific, answerable things: a read of the previous night's U.S. market in terms of today's Korean market, and the conditions under which a buy/sell boundary makes sense. Both are information, not advice. Both are inside what the GPT can legally give.</li>
       </ul>
-      <p><span class="inline-note">[Kelly: two re-interview quotes in your research notes are marked paraphrased rather than verbatim, so they are deliberately not quoted anywhere on this page. If you have the exact wording, they'd strengthen this section.]</span></p>
     </div>
   </section>
 
@@ -287,7 +285,7 @@
 [종목] 단기 급등이면 가격밴드와 수급 기준 알려줘
 내 종목 단기 하락이면 홀딩/차익실현 판단 기준 알려줘</div>
       <p class="spec-gloss">"Look at last night's U.S. market and tell me the direction for Korean stocks today" · "Sort today's news on my holdings into good and bad" · "If [holding] has spiked short term, tell me the price bands and the supply-demand criteria" · "If my holdings dip short term, tell me the criteria for holding vs. taking profit"</p>
-      <p>She doesn't have to know how to write a prompt, because the prompts are already written, and they're hers. Prompt engineering, moved off the user and into the setup. That's the whole thesis in one interface element. <span class="inline-note">[Kelly: the third starter names a specific holding in the real build; it's shown as [종목] here per the privacy call. Confirm, or give a generic phrasing you'd rather use.]</span></p>
+      <p>She doesn't have to know how to write a prompt, because the prompts are already written, and they're hers. Prompt engineering, moved off the user and into the setup. That's the whole thesis in one interface element.</p>
 
       <h3 class="case-subhead is-spaced">Designing by turning things off</h3>
       <p>ChatGPT offers four capabilities. I enabled one.</p>
@@ -338,11 +336,11 @@
   </section>
 
   <section class="wrap case-next">
-    <a href="../health-u/">
+    <a href="../scrim/">
       <div>
         <p class="next-label">Next case →</p>
-        <h2>Health U</h2>
-        <p class="next-desc">Healthcare in one place, so the patient stops being the admin.</p>
+        <h2>Scrim</h2>
+        <p class="next-desc">Nearby activities, and the people to do them with.</p>
       </div>
     </a>
   </section>

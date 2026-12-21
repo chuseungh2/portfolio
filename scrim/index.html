@@ -46,14 +46,10 @@
 
   <section class="wrap case-hero">
     <div class="case-mark" aria-hidden="true" data-mark="scrim"></div>
-    <p class="case-eyebrow">Case 01 / Mobile app</p>
+    <p class="case-eyebrow">Case 03 / Mobile app</p>
     <h1>Scrim</h1>
     <p class="tagline">An app for the things you'd do, if you weren't doing them alone.</p>
 
-    <figure class="case-hero-visual case-image-figure is-phone">
-      <img width="780" height="2062" fetchpriority="high" decoding="async" src="../assets/images/scrim/scrim-home-discover.png" alt="The first thing you see is people to play with: the payoff, before any setup." style="width:100%;height:auto">
-      <figcaption class="case-figure-caption">The first thing you see is people to play with: the payoff, before any setup.</figcaption>
-    </figure>
 
     <dl class="case-meta-strip">
       <div><dt>Type</dt><dd>Mobile app</dd></div>
@@ -86,15 +82,22 @@
     </div>
   </section>
 
+  <section class="wrap case-hero-media">
+    <figure class="case-hero-visual case-image-figure is-landscape">
+      <img width="1200" height="900" fetchpriority="high" decoding="async" src="../assets/images/scrim/scrim-hero-trio.jpg" alt="Three Scrim screens side by side: nearby events with people to play with, the map of games nearby, and messages with the people you're meeting." style="width:100%;height:auto">
+      <figcaption class="case-figure-caption">The first thing you see is people to play with: the payoff, before any setup.</figcaption>
+    </figure>
+  </section>
+
   <section class="wrap case-section">
     <div class="case-section-head">
       <span class="num">01</span>
       <h2>Context &amp; <em>problem</em></h2>
     </div>
     <div class="case-body">
-      <p>People are moving less. Only 32% of adults 18–44 actually meet the federal guidelines for aerobic and strength activity in their free time (CDC/NHIS, 2024). They're also alone more: 79% of Gen Z reported feeling lonely in the past year, the highest of any generation (Cigna's 2020 Loneliness Index). Both trends are getting worse at once, and they meet in a specific place: 38% of 18-to-34-year-olds say not having someone to exercise with is a real obstacle, and just over half say a friend or family member joining is what actually gets them moving (AARP, 2018).</p>
+      <p>People are moving less. Only 32% of adults 18–44 actually meet the federal guidelines for aerobic and strength activity in their free time (CDC/NHIS, 2024). They're also alone more: 79% of Gen Z reported feeling lonely in the past year, the highest of any generation (Cigna's 2020 Loneliness Index). Both show up in the same place: 38% of 18-to-34-year-olds say not having someone to exercise with is a real obstacle, and just over half say a friend or family member joining is what actually gets them moving (AARP, 2018).</p>
       <p>Which is to say: it's not that people don't want to be active. It's that the things they'd actually show up to are the things they'd do with someone, and the <em>with-someone</em> is missing.</p>
-      <p>It's a strange kind of alone: hundreds of people watching a feed, and still no one to play tennis with on Saturday. That's the gap Scrim is built for. Not the loneliness or the inactivity in isolation, but the place where they meet: where the activity that doesn't happen and the connection that doesn't happen are the same missing thing.</p>
+      <p>It's a strange kind of alone: hundreds of people watching a feed, and still no one to play tennis with on Saturday. That's the gap Scrim is built for.</p>
       <p><strong>The three problems Scrim addresses:</strong></p>
       <ol class="case-ordered">
         <li><strong>People want to be active <em>with others</em> but can't find them.</strong> Existing networks don't translate into actual plans.</li>
@@ -102,7 +105,6 @@
         <li><strong>The current workarounds are fragmented.</strong> Group chats, social media, and event boards weren't built for "I want to play tennis Saturday at 10."</li>
       </ol>
       <p><strong>Who it's for.</strong> People who want to be more active and more connected, but won't show up alone. Specifically: young adults looking for social and active lifestyles; busy professionals who want flexible ways to stay active; people new to a city; casual players who aren't trying to compete, just to <em>be there.</em></p>
-      <p><strong>Constraints.</strong> Course project, team of 5, two-month timeline (late March – May 2026).</p>
     </div>
   </section>
 
@@ -119,7 +121,7 @@
         <span>Hi-fi prototype</span>
       </div>
       <p><strong>Team of 5.</strong> Research was shared work across the team. From the IA onward, the design track concentrated on me: I owned the information architecture, the full UI design, and the hi-fi prototype. The screens and the interaction linking that makes it clickable are both mine. The other team members took on other parts of the project.</p>
-      <p>It's a different role shape than <a href="../asah/">Asah</a> (where I led the backend) or <a href="../health-u/">Health U</a> (solo). What it shares with both: every screen the user actually touches is one I designed.</p>
+      <p>It's a different role shape than <a href="../asah/">Asah</a> (where I built the backend with a teammate) or <a href="../health-u/">Health U</a> (solo). What it shares with Health U: every screen the user actually touches is one I designed.</p>
     </div>
   </section>
 
@@ -130,14 +132,31 @@
     </div>
     <div class="case-body">
       <p>The research came in three layers, and each one fed something specific into the product.</p>
-      <p><strong>Secondary research</strong> mapped the size and shape of the problem. The Gen Z loneliness figure (79%, Cigna), the share of adults who actually meet activity guidelines (32%, CDC), and the workout-partner figures (38% call it a real obstacle, 52% say a friend joining is what gets them moving, per AARP) all pointed in the same direction: this is a <em>behavior</em> problem, not an information problem. People know they should be active. They just won't show up alone.</p>
-      <p><strong>Competitor analysis</strong> clarified what the existing tools weren't doing. Meetup is broad and built for events, not personalized matching. Strava is built for tracking solo workouts, not connecting people. Playtomic does player-court matching well, but only for racket sports. On a feature grid of <em>social matching · cross-activity · real-time · skill-level match</em>, Meetup, Strava, and Playtomic each hit one or two. None of them hit all four. That four-corner overlap is the space Scrim sits in.</p>
+      <p><strong>Secondary research</strong>, the figures above, all pointed in the same direction: this is a <em>behavior</em> problem, not an information problem. People know they should be active. They just won't show up alone.</p>
+      <p><strong>Competitor analysis</strong> clarified what the existing tools weren't doing. On a feature grid of <em>social matching · cross-activity · real-time · skill-level match</em>, each hit one or two. None of them hit all four. That four-corner overlap is the space Scrim sits in.</p>
+      <table class="compare-table">
+        <thead><tr><th scope="col">Tool</th><th scope="col">Built for</th><th scope="col">What it doesn't do</th></tr></thead>
+        <tbody>
+          <tr><td>Meetup</td><td>Broad events</td><td>Personalized matching</td></tr>
+          <tr><td>Strava</td><td>Tracking solo workouts</td><td>Connecting people</td></tr>
+          <tr><td>Playtomic</td><td>Player and court matching</td><td>Anything beyond racket sports</td></tr>
+        </tbody>
+      </table>
       <p><strong>Persona development</strong>, grounded in the secondary research above, turned the numbers and the gap into three people we kept testing every design decision against:</p>
-      <ul>
-        <li><strong>Calming Carmen, 20, college student, Clemson, SC.</strong> Yoga, Pilates, time outdoors. Naturally social, but can't turn casual friendships into real plans. Her concern is <em>safety</em>: joining activities with strangers, plans that fall through, too many options to sort. Features she'd want: verified profiles, skill-and-vibe matching, small-group recommendations over large events, easy last-minute plans.</li>
-        <li><strong>Striking Stuart, 30, kickboxing trainer, Whittier, CA.</strong> Trains outdoors and at gyms; can't reliably find sparring partners. Busy schedule; likes competitive but respectful company. His concern is <em>no-shows and the time cost of organizing.</em> Features he'd want: skill-level matching, a ratings/reputation system for reliable partners, scheduling filters, easy group-event creation.</li>
-        <li><strong>Tiffany Tennis, 43, recreational player, Atlanta, GA.</strong> Plays to stay active and socialize while balancing family and personal time; wants friendly, low-pressure matches. Her concern is <em>safety and intimidation</em>: meeting unfamiliar people, overly competitive players. Features she'd want: a trusted, verified community, group meetups and social leagues, in-app chat to coordinate.</li>
-      </ul>
+      <div class="persona-stack">
+        <figure class="artifact">
+          <img width="2400" height="1350" loading="lazy" decoding="async" src="../assets/images/scrim/scrim-persona-carmen.png" alt="Calming Carmen, 20, college student, Clemson SC. Background, ideal features (verified profiles, skill-and-vibe matching, small-group recommendations), and main concerns (feels unsafe joining activities with strangers; plans fall through)." style="width:100%;height:auto">
+          <figcaption class="case-figure-caption">Carmen is the cautious one. Every trust signal in the product exists because of her.</figcaption>
+        </figure>
+        <figure class="artifact">
+          <img width="2400" height="1350" loading="lazy" decoding="async" src="../assets/images/scrim/scrim-persona-stuart.png" alt="Striking Stuart, 30, kickboxing trainer, Whittier CA. Background, ideal features (skill-level matching, scheduling filters, a ratings and reputation system), and main concerns (people canceling last minute; limited time to organize)." style="width:100%;height:auto">
+          <figcaption class="case-figure-caption">Stuart is the one whose time gets wasted. No-shows and organizing overhead are his whole problem.</figcaption>
+        </figure>
+        <figure class="artifact">
+          <img width="2400" height="1350" loading="lazy" decoding="async" src="../assets/images/scrim/scrim-persona-tiffany.png" alt="Tiffany Tennis, 43, Atlanta GA. Background, ideal features (group meetups and social leagues, safe profile verification, in-app chat), and main concerns (finding players with similar schedules and skill; intimidating players)." style="width:100%;height:auto">
+          <figcaption class="case-figure-caption">Tiffany is the one who leaves if the first screen feels like work. She's the reason onboarding is four quick taps, not a form.</figcaption>
+        </figure>
+      </div>
       <p>What the three personas have in common matters more than what's different about them: every one of them named <em>trust</em> and <em>effort</em>, being safe and being low-friction, before they named the activity itself.</p>
     </div>
   </section>
@@ -150,7 +169,6 @@
     <div class="case-body">
       <p>No usage data existed yet, so success wasn't a number to hit. It was a bar the design had to clear before anyone would trust it enough to show up.</p>
       <p>The product's whole pitch was to <em>make the meeting part frictionless</em>, so that became the test: could a stranger go from "I want to play tennis Saturday" to an actual plan, with people they trust enough to show up for, in as few steps as possible? Onboarding was held to four quick questions and nothing more. The IA was held to a rule that no screen could exist unless it moved the user one step closer to a plan. Trust signals had to live in the flow itself, not on a settings screen a cautious user like Carmen would never find.</p>
-      <p><span class="inline-note">[Kelly: this is my read of your implicit success bar, built from your own copy in Decisions 01-03 — confirm it's right or rewrite it. If the final critique set a more specific bar (a rubric, a professor's stated expectation), that's worth naming here instead.]</span></p>
     </div>
   </section>
 
@@ -234,24 +252,10 @@
         </figure>
       </div>
 
-      <div class="persona-stack">
-        <figure class="artifact">
-          <img width="2400" height="1350" loading="lazy" decoding="async" src="../assets/images/scrim/scrim-persona-carmen.png" alt="Calming Carmen, 20, college student, Clemson SC. Background, ideal features (verified profiles, skill-and-vibe matching, small-group recommendations), and main concerns (feels unsafe joining activities with strangers; plans fall through)." style="width:100%;height:auto">
-          <figcaption class="case-figure-caption">Carmen is the cautious one. Every trust signal in the product exists because of her.</figcaption>
-        </figure>
-        <figure class="artifact">
-          <img width="2400" height="1350" loading="lazy" decoding="async" src="../assets/images/scrim/scrim-persona-stuart.png" alt="Striking Stuart, 30, kick-box trainer, Whittier CA. Background, ideal features (skill-level matching, scheduling filters, a ratings and reputation system), and main concerns (people canceling last minute; limited time to organize)." style="width:100%;height:auto">
-          <figcaption class="case-figure-caption">Stuart is the one whose time gets wasted. No-shows and organizing overhead are his whole problem.</figcaption>
-        </figure>
-        <figure class="artifact">
-          <img width="2400" height="1350" loading="lazy" decoding="async" src="../assets/images/scrim/scrim-persona-tiffany.png" alt="Tiffany Tennis, 43, Atlanta GA. Background, ideal features (group meetups and social leagues, safe profile verification, in-app chat), and main concerns (finding players with similar schedules and skill; intimidating players)." style="width:100%;height:auto">
-          <figcaption class="case-figure-caption">Tiffany is the one who leaves if the first screen feels like work. She's the reason onboarding is four quick taps, not a form.</figcaption>
-        </figure>
-      </div>
 
       <h3 class="case-subhead is-spaced">5b · Final solution</h3>
       <div class="screen-walkthrough">
-        <!-- [Kelly: scrim-onboarding-1.png and scrim-onboarding-2.png are not exported yet
+        <!-- [TODO: scrim-onboarding-1.png and scrim-onboarding-2.png are not exported yet
              (Figma 548:790 and 548:1092, see codex-image-handoff.md).
              Drop the PNGs into assets/images/scrim/ and restore these two screens —
              then renumber the six live screens below back to 03-08:
@@ -348,15 +352,14 @@
     <div class="case-body">
       <p>A first round of user testing ran at midterm, with one participant. The clearest thing it surfaced was in the event flow: after tapping to join, testers weren't sure the action had registered. An earlier confirmation state read as too quiet to trust. The fix was to make "joined" unmistakable: a clear <em>Joined</em> state that unlocks Participants and Chat, so the app confirms the commitment instead of leaving the user to guess whether it worked. The pair below shows that fix in place: the screen before the tap, and the unmistakable state after it.</p>
       <p>The final critique praised the app itself and the features it shipped with.</p>
-      <p><span class="inline-note">[Kelly: worth naming which features the critique actually singled out, if you remember — that's a stronger sentence than the general one above. Also still open: was there a second testing round between midterm and final, and if so what came out of it? And if the actual too-quiet confirmation screen still exists in Figma's version history, export it as scrim-event-joined-before.png and I'll swap it in here for a true before/after of the fix itself; right now this pair shows pre-tap → post-tap of the current design, not the original broken state.]</span></p>
       <div class="artifact-grid">
         <figure class="artifact is-phone">
           <img width="932" height="1840" loading="lazy" decoding="async" src="../assets/images/scrim/scrim-event-detail.png" alt="Before tapping Join: the decision screen, with nothing confirmed yet." style="width:100%;height:auto">
-          <figcaption class="case-figure-caption">Before: the screen a user sees right up until they tap Join.</figcaption>
+          <figcaption class="case-figure-caption">Before tapping Join: the screen a user sees right up until the tap.</figcaption>
         </figure>
         <figure class="artifact is-phone">
           <img width="932" height="1902" loading="lazy" decoding="async" src="../assets/images/scrim/scrim-event-joined.png" alt="After tapping Join: an unmistakable Joined state, with Participants and Chat unlocked." style="width:100%;height:auto">
-          <figcaption class="case-figure-caption">After: Joined is unmistakable, and Participants and Chat unlock immediately.</figcaption>
+          <figcaption class="case-figure-caption">After tapping Join: Joined is unmistakable, and Participants and Chat unlock immediately.</figcaption>
         </figure>
       </div>
     </div>
@@ -375,11 +378,11 @@
   </section>
 
   <section class="wrap case-next">
-    <a href="../todays-stock/">
+    <a href="../health-u/">
       <div>
         <p class="next-label">Next case →</p>
-        <h2>Today's Stock</h2>
-        <p class="next-desc">She didn't need a new tool. She needed the one she already had to be set up for her.</p>
+        <h2>Health U</h2>
+        <p class="next-desc">Healthcare in one place, so the patient stops being the admin.</p>
       </div>
     </a>
   </section>
