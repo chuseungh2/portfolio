@@ -679,6 +679,27 @@ a.work-row:hover .row-thumb { transform: scale(1.02); }
   letter-spacing: -.025em;
   max-width: 14ch;
 }
+/* About page hero: name on the left, portrait on the right (stacks on phones) */
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 360px);
+  gap: 56px;
+  align-items: end;
+}
+.about-hero-photo { margin: 0; }
+.about-hero-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--grid-strong);
+}
+@media (max-width: 760px) {
+  .about-hero-grid { grid-template-columns: 1fr; gap: 28px; }
+  .about-hero-photo { max-width: 260px; order: -1; }
+}
+
 /* About page: three crochet photos in a row (3:4 each) */
 .about-crochet-row {
   display: grid;
