@@ -98,6 +98,20 @@ Sarigoz, Elly Hsieh, Gloria Ha) and approved a fix list. Applied:
 
 ---
 
+## 2026-12-21 — About: portrait, How I work, highlights
+
+- **Portrait** on `/about/` (hero, right of the name; above it on phones) and on the home About grid.
+- **02 How I work** rewritten from Kelly's answers: research across Claude, ChatGPT, Gemini and NotebookLM depending
+  on the question, checked against sources she finds herself; design and prototyping in Figma; AI coding tools only
+  when an idea needs real code (Shape vs. Letter test, Deloitte web prototype). "I prototype with AI every day" was
+  wrong (she prototypes in Figma) and is gone.
+- **Highlights list** under it, facts already on the site or resume only: Deloitte UX team lead (7 people),
+  SCAD Hack IX 3rd place as team lead, Today's Stock 3 versions / 3 test rounds, two Arduino objects.
+- **Contact line**: "Ask me about designing with AI, or what I'm crocheting this week."
+- Name pronunciation line: considered (references Xhulia, Elly) and **dropped** by Kelly. No English spelling gives
+  the Korean vowel in 승; "sung" reads as 성.
+
+
 ## 2026-12-19 — PAWSE and Sneaky Cactus get their own pages
 
 - **New pages `/pawse/` and `/sneaky-cactus/`**, linked from Playground cards 04 and 05 (the cards are links
