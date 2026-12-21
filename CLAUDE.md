@@ -69,6 +69,11 @@ Push to `main`. There's no CI, no build, no bundler — what's in the repo is wh
 That also means **a broken image path is live the moment it's pushed**; see the broken-image
 table in `CASE-STUDY-TODO.md` for the ones currently parked.
 
+**Every page links `styles.css?v=…` and `main.js?v=…`.** When you change either file, bump the
+`v=` value in all pages (one `sed` over `*/index.html` and `index.html`). Without it, returning
+visitors keep the old cached CSS for a while and see new markup with old styles, which looked
+broken on 2026-12-21 (oversized thumbnail images).
+
 ---
 
 ## Conventions that aren't obvious from the code
